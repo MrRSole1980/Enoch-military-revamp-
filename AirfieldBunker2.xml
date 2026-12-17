@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<map>
+	<group name="Land_Underground_Storage_Ammo2" pos="3929.194580 238.859451 10043.208008" rpy="-0.000000 0.000000 133.197891" a="-43.1979"/>
+	<group name="Land_Underground_Entrance" pos="3970.844482 238.889236 10112.386719" rpy="-0.000000 0.000000 -135.998810" a="-134.001"/>
+	<group name="Land_Underground_Storage_POX2" pos="3960.086914 238.865051 10076.220703" rpy="-0.000000 0.000000 133.219742" a="-43.2197"/>
+	<group name="Land_Underground_Storage_POX2" pos="3944.630615 238.862473 10059.684570" rpy="-0.000000 0.000000 133.219742" a="-43.2197"/>
+	<group name="Land_Underground_Storage_Ammo2" pos="3903.025391 238.866837 10040.194336" rpy="-0.000000 0.000000 -136.818115" a="-133.182"/>
+	<group name="Land_Mil_Barracks1" pos="3938.164551 241.287048 10098.772461" rpy="-0.000000 0.000000 43.207520" a="46.7925"/>
+	<group name="Land_Mil_Barracks1" pos="3923.238525 241.233246 10082.685547" rpy="-0.000000 0.000000 43.207520" a="46.7925"/>
+	<group name="Land_Mil_Barracks1" pos="3907.636719 241.382782 10066.087891" rpy="-0.000000 0.000000 43.207520" a="46.7925"/>
+	<group name="Land_Mil_Barracks4" pos="3913.645508 240.576614 10072.403320" rpy="-0.000000 0.000000 44.556126" a="45.4439"/>
+	<group name="Land_Mil_Barracks4" pos="3929.282715 240.605743 10088.961914" rpy="-0.000000 0.000000 42.684231" a="47.3158"/>
+	<group name="Land_Mil_Barracks4" pos="3944.523926 240.559814 10105.314453" rpy="-0.000000 0.000000 42.684235" a="47.3158"/>
+	<group name="Land_Mil_Barracks_Round" pos="3947.704102 239.802322 10071.616211" rpy="-0.000000 0.000000 131.824036" a="-41.824"/>
+	<group name="Land_Mil_Barracks_Round" pos="3932.237549 239.822861 10055.155273" rpy="-0.000000 0.000000 131.824036" a="-41.824"/>
+	<group name="Land_Mil_Barracks_Round" pos="3963.113525 239.813995 10088.219727" rpy="-0.000000 0.000000 131.824036" a="-41.824"/>
+</map>

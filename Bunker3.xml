@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<map>
+	<group name="Land_Wreck_offroad02_aban2" pos="2189.587402 304.734528 11108.622070" rpy="-0.000000 0.000000 -134.201004" a="-135.799"/> <!--Bunker3-->
+	<group name="Land_Underground_Entrance" pos="2172.052002 303.162292 11078.679688" rpy="-0.000000 0.000000 -92.205605" a="-177.794"/>
+	<group name="bldr_mil_fortified_nest_big" pos="2173.734619 312.792145 11078.740234" rpy="-0.000000 0.000000 -91.810593" a="-178.189"/>
+	<group name="Land_Mil_AircraftShelter" pos="2144.242432 303.101593 11077.229492" rpy="-0.000000 0.000000 -91.580261" a="-178.42"/>
+	<group name="Land_BusStation_wall_bench" pos="2136.468750 304.526581 11076.421875" rpy="0.000000 0.000000 -1.400749" a="91.4007"/>
+	<group name="Land_BusStation_wall_bench" pos="2136.387207 304.526581 11079.410156" rpy="-0.000000 0.000000 -1.400749" a="91.4007"/>
+	<group name="Land_BusStation_wall_bench" pos="2136.336670 304.526581 11081.918945" rpy="-0.000000 0.000000 -1.400750" a="91.4007"/>
+	<group name="Land_BusStation_wall_bench" pos="2136.560547 304.526581 11072.182617" rpy="0.000000 0.000000 -1.082382" a="91.0824"/>
+	<group name="Land_BusStation_wall_bench" pos="2136.509277 304.526581 11074.495117" rpy="0.000000 0.000000 -1.879642" a="91.8796"/>
+	<group name="StaticObj_BusStation_wall" pos="2136.050537 306.377014 11076.377930" rpy="0.000000 0.000000 -1.082751" a="91.0827"/>
+	<group name="StaticObj_BusStation_wall" pos="2135.984863 307.641785 11078.583984" rpy="-0.000000 0.000000 -1.082751" a="91.0827"/>
+	<group name="StaticObj_Misc_SupplyBox2_DE" pos="2163.820801 303.990692 11072.833984" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox2_DE" pos="2161.561523 303.942322 11072.769531" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox2_DE" pos="2163.813965 304.011139 11074.866211" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox2_DE" pos="2161.522461 303.859528 11074.702148" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox3_DE" pos="2157.966797 303.859528 11072.603516" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox3_DE" pos="2157.982910 303.859528 11074.544922" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox3_DE" pos="2155.226074 303.859528 11072.399414" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox3_DE" pos="2155.286865 303.859528 11074.380859" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox1_DE" pos="2151.846436 303.598328 11072.125000" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox1_DE" pos="2148.682861 303.598328 11072.059570" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox1_DE" pos="2151.889160 303.598328 11074.307617" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_Misc_SupplyBox1_DE" pos="2148.831055 303.598328 11074.194336" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_ammoboxes_stacked" pos="2163.884766 303.903992 11083.098633" rpy="-0.000000 0.000000 86.567055" a="3.43295"/>
+	<group name="StaticObj_ammoboxes_stacked" pos="2163.992920 303.903992 11081.304688" rpy="-0.000000 0.000000 86.567055" a="3.43295"/>
+	<group name="StaticObj_ammoboxes_big" pos="2160.356445 304.037567 11081.935547" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_ammoboxes_big" pos="2156.329590 304.037567 11081.583008" rpy="-0.000000 0.000000 89.431358" a="0.568642"/>
+	<group name="StaticObj_ammoboxes_single" pos="2163.969971 303.614105 11079.878906" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_ammoboxes_stacked" pos="2153.098389 303.752380 11082.825195" rpy="-0.000000 0.000000 87.841888" a="2.15811"/>
+	<group name="StaticObj_ammoboxes_stacked" pos="2153.163574 303.752380 11080.969727" rpy="-0.000000 0.000000 87.841888" a="2.15811"/>
+	<group name="StaticObj_ammoboxes_big" pos="2144.309814 304.037567 11073.566406" rpy="-0.000000 0.000000 0.000000" a="90"/>
+	<group name="StaticObj_ammoboxes_stacked" pos="2141.020508 303.752380 11074.074219" rpy="-0.000000 0.000000 -92.010956" a="-177.989"/>
+	<group name="Land_wreck_truck01_aban2_green" pos="2146.309326 303.116150 11079.768555" rpy="-0.000000 0.000000 113.283218" a="-23.2832"/>
+	<group name="StaticObj_ammoboxes_stacked" pos="2141.462891 303.854706 11081.333984" rpy="-0.000000 0.000000 -92.010956" a="-177.989"/>
+	<group name="StaticObj_ammoboxes_stacked" pos="2141.146240 303.752380 11072.147461" rpy="-0.000000 0.000000 -92.010956" a="-177.989"/>
+	<group name="Land_Wreck_offroad02_aban2" pos="2186.070068 304.739105 11070.442383" rpy="-0.000000 0.000000 -5.325135" a="95.3251"/>
+	<group name="Land_wreck_truck01_aban2_green" pos="2186.689697 303.092346 11079.410156" rpy="-0.000000 0.000000 -2.186913" a="92.1869"/>
+	<group name="Land_Wreck_offroad02_aban2" pos="2185.621582 304.680847 11090.217773" rpy="-0.000000 0.000000 -5.325135" a="95.3251"/>
+	<group name="Land_Wreck_offroad02_aban2" pos="2189.969238 304.650909 11102.923828" rpy="-0.000000 0.000000 -134.201004" a="-135.799"/> <!--Bunker3-->
+</map>

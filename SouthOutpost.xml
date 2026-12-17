@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<map>
+    <group name="Land_Underground_Storage_POX2" pos="6059.824707 471.802765 616.838623" rpy="-0.000000 0.000000 -97.266289" a="-172.734"/> <!--SouthOutpost-->
+	<group name="Land_Mil_Tent_Big3" pos="6078.036133 472.842712 691.329773" rpy="-0.000000 0.000000 127.283043" a="-37.283"/>
+	<group name="Land_Mil_Tent_Big3" pos="6066.434082 471.090698 674.054138" rpy="-0.000000 0.000000 127.283043" a="-37.283"/>
+	<group name="Land_Mil_Tent_Big3" pos="6085.340332 472.805695 663.121460" rpy="-0.000000 0.000000 127.283043" a="-37.283"/>
+	<group name="Land_Mil_Tent_Big3" pos="6102.962402 474.173431 650.807800" rpy="-0.000000 0.000000 127.283043" a="-37.283"/>
+	<group name="Land_Mil_Tent_Big3" pos="6119.686523 475.471924 638.068604" rpy="-0.000000 0.000000 127.283043" a="-37.283"/>
+	<group name="Land_Mil_Fortified_Nest_Watchtower" pos="6102.006348 474.563873 604.911438" rpy="0.000000 0.000000 -23.096056" a="113.096"/>
+	<group name="Land_Mil_Fortified_Nest_Watchtower" pos="6047.625488 471.246490 665.145630" rpy="0.000000 0.000000 -47.277000" a="137.277"/>
+	<group name="Land_Mil_ControlTower" pos="6071.675293 478.496399 642.609924" rpy="-0.000000 0.000000 129.164902" a="-39.1649"/>
+	<group name="Land_Mil_Tent_Big3" pos="6129.662598 475.893250 653.537170" rpy="-0.000000 0.000000 131.648682" a="-41.6487"/>
+	<group name="Land_Mil_Tent_Big3" pos="6113.587891 474.940094 667.097046" rpy="-0.000000 0.000000 127.283043" a="-37.283"/>
+	<group name="Land_Mil_Tent_Big3" pos="6095.275391 473.804230 679.318237" rpy="-0.000000 0.000000 127.283043" a="-37.283"/>
+	<group name="Land_Underground_Storage_POX2" pos="6059.824707 471.802765 616.838623" rpy="-0.000000 0.000000 -97.266289" a="-172.734"/> <!--SouthOutpost-->
+</map>
